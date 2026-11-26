@@ -1,9 +1,10 @@
 package engetelecom.poo;
 
 import javax.swing.text.MaskFormatter;
+import java.io.Serializable;
 import java.text.ParseException;
 
-public class Telefone {
+public class Telefone implements Serializable {
 
    private String valor;
 

@@ -81,4 +81,12 @@ public class Agenda {
         contatos.forEach(((c) -> sb.append(c).append("\n").append("----------------------------------------\n\n")));
         return sb.toString();
     }
+
+    public ArrayList<Contato> getContatos() {
+        return contatos;
+    }
+
+    public void setContatos(ArrayList<Contato> contatos) {
+        this.contatos = contatos;
+    }
 }
